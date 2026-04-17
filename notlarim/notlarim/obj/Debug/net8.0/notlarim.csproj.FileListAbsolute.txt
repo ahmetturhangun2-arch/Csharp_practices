@@ -1,0 +1,4 @@
+C:\Users\gunah\source\repos\notlarim\notlarim\obj\Debug\net8.0\notlarim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gunah\source\repos\notlarim\notlarim\obj\Debug\net8.0\notlarim.AssemblyInfoInputs.cache
+C:\Users\gunah\source\repos\notlarim\notlarim\obj\Debug\net8.0\notlarim.AssemblyInfo.cs
+C:\Users\gunah\source\repos\notlarim\notlarim\obj\Debug\net8.0\notlarim.csproj.CoreCompileInputs.cache
